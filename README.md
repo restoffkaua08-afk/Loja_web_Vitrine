@@ -1,116 +1,108 @@
-🛍️ Loja Web Vitrine — Plataforma de Agregação de Produtos
+# LOJA WEB VITRINE
 
-Sistema web desenvolvido para simular uma vitrine digital de produtos, permitindo que usuários explorem itens, visualizem detalhes e sejam redirecionados para lojas oficiais externas.
+<div align="center">
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111827,45:7C3AED,100:EC4899&text=LOJA%20WEB%20VITRINE&fontColor=FFFFFF&fontSize=42&fontAlignY=38&animation=fadeIn&desc=CAT%C3%81LOGO%20AGREGADOR%20DE%20PRODUTOS&descAlignY=59&descSize=15" alt="LOJA WEB VITRINE"/>
 
-📌 Sobre o Projeto
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=EC4899&center=true&vCenter=true&width=900&lines=React%20%E2%80%A2%20Vite%20%E2%80%A2%20PHP;Projeto+educacional+em+evolu%C3%A7%C3%A3o;Construindo.+Testando.+Evoluindo." alt="Stack"/>
 
-O projeto simula uma plataforma de agregação de produtos (modelo afiliado), onde os usuários podem navegar por itens, aplicar filtros e acessar links externos para compra.
+<br>
 
-A aplicação foi construída com separação entre front-end (React) e back-end (PHP), proporcionando uma arquitetura mais próxima de sistemas reais.
+### Catálogo agregador de produtos.
 
-Além do uso como portfólio, o sistema foi pensado como base para evolução futura em um projeto comercial.
+<br>
 
----
+![Status](https://img.shields.io/badge/STATUS-EM%20EVOLUÇÃO-EC4899?style=for-the-badge&labelColor=111827)
+![Type](https://img.shields.io/badge/PROJETO-PORTFÓLIO-7C3AED?style=for-the-badge&labelColor=111827)
 
-🚀 Funcionalidades
+</div>
 
-👤 Usuário
-- Visualização de produtos
-- Filtro por categoria, marca e nome
-- Busca dinâmica
-- Visualização de detalhes em modal
-- Redirecionamento para lojas oficiais
-- Sistema de favoritos
-- Alternância de tema (claro/escuro)
+<br>
 
-🔐 Interface
-- Menu responsivo (hambúrguer)
-- Layout moderno e intuitivo
-- Efeito visual com foco em experiência do usuário
+# `> PROJECT.OVERVIEW`
 
-🛠️ Sistema
-- Consumo de dados via API (PHP)
-- Renderização dinâmica com React
-- Estrutura organizada por componentes
+A Loja Web Vitrine é uma plataforma de descoberta de produtos. Usuários podem pesquisar, filtrar, favoritar itens e acessar lojas externas, sem que a aplicação realize vendas diretamente.
 
----
+<br>
 
-🧠 Regras de Negócio
+# `> CORE.TECH_STACK`
 
-- O sistema não realiza vendas diretas
-- Todos os produtos redirecionam para lojas externas
-- Cada produto possui um link único de acesso
-- Estrutura preparada para futura implementação de rastreamento de cliques
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=react,js,php,vite,html,css,git,github&theme=dark" alt="Tecnologias utilizadas"/>
 
-🛠️ Tecnologias Utilizadas
+</div>
 
-Front-end:
-- React (Vite)
-- JavaScript (ES6+)
-- CSS3 (Flexbox, Grid, animações)
+**Stack principal:** React • Vite • PHP
 
-Back-end:
-- PHP (API REST simples)
+<br>
 
----
+# `> SYSTEM.FEATURES`
 
-📂 Estrutura do Projeto
+- catálogo de produtos;
+- busca e filtros;
+- páginas de marcas e categorias;
+- detalhes em modal;
+- favoritos;
+- temas claro e escuro;
+- API PHP e configuração de banco;
 
-/
-├── frontend/
-│   ├── components/
-│   ├── pages/
-│   ├── services/
-│   └── App.jsx
-│
-├── backend/
-│   ├── api/
-│   ├── controllers/
-│   └── models/
+<br>
 
----
+# `> PROJECT.STRUCTURE`
 
-▶️ Como Executar
+```text
+webLoja-Plataform/
+├── src/components/
+├── src/pages/
+├── src/services/
+└── api/
+```
 
-1. Clone o repositório:
-git clone https://github.com/restoffkaua08-afk/Loja_web_Vitrine.git
+A árvore acima representa os componentes principais encontrados no repositório.
 
-2. Acesse a pasta do projeto:
-cd Loja_web_Vitrine
+<br>
 
-3. Inicie o backend (XAMPP ou servidor PHP)
+# `> GETTING.STARTED`
 
-4. Execute o frontend:
-npm install
-npm run dev
+1. Acesse `webLoja-Plataform`.
+2. Execute `npm install` e `npm run dev`.
+3. Configure e inicie a API PHP no ambiente local.
 
----
+<br>
 
-🎯 Objetivo do Projeto
+# `> QUALITY.ASSURANCE`
 
-- Simular uma plataforma real de agregação de produtos
-- Praticar integração entre front-end e back-end
-- Desenvolver habilidades com React e PHP
-- Criar base para evolução em um sistema comercial
+Valide os fluxos principais, a responsividade, os links e o console do navegador antes de publicar alterações. Funcionalidades futuras não são apresentadas como concluídas.
 
----
+<br>
 
-🔮 Possíveis Melhorias
+# `> PROJECT.ROADMAP`
 
-- Integração com APIs reais de produtos
-- Implementação de sistema de afiliados (links rastreáveis)
-- Dashboard administrativo
-- Sistema de autenticação
-- Otimização para SEO
-- Deploy em ambiente de produção
+- [ ] integrar dados reais;
+- [ ] rastrear cliques de afiliados;
+- [ ] criar painel administrativo;
+- [ ] adicionar testes;
 
----
+<br>
 
-👨‍💻 Autor
+# `> ENGINEERING.PRINCIPLES`
 
-Kauã Restoff  
-GitHub: https://github.com/restoffkaua08-afk
+> **Código de qualidade começa com propósito claro, estrutura compreensível e documentação honesta.**
+
+<br>
+
+# `> DEVELOPER`
+
+## Kauã Restoff
+
+[![GitHub](https://img.shields.io/badge/GitHub-restoffkaua08--afk-181717?style=for-the-badge&logo=github)](https://github.com/restoffkaua08-afk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kauã%20Restoff-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kau%C3%A3-restoff-2821163a0)
+
+<div align="center">
+
+## `BUILD • TEST • EVOLVE`
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:111827,45:7C3AED,100:EC4899" alt="Rodapé"/>
+
+</div>
